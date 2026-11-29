@@ -1,0 +1,12 @@
+{"id": "qa-001", "prompt": "What is the capital of France? Answer with just the city name.", "reference": "Paris", "tags": ["qa", "geography"], "grading": [{"type": "contains", "answers": ["Paris"]}]}
+{"id": "qa-002", "prompt": "What is the chemical symbol for gold? Answer with just the symbol.", "reference": "Au", "tags": ["qa", "science"], "grading": [{"type": "contains", "answers": ["Au"]}]}
+{"id": "qa-003", "prompt": "Which planet is known as the Red Planet? Answer with just the planet name.", "reference": "Mars", "tags": ["qa", "science"], "grading": [{"type": "contains", "answers": ["Mars"]}]}
+{"id": "qa-004", "prompt": "Who wrote the play Romeo and Juliet? Answer with just the name.", "reference": "William Shakespeare", "tags": ["qa", "literature"], "grading": [{"type": "contains", "answers": ["Shakespeare"]}]}
+{"id": "qa-005", "prompt": "What is the largest ocean on Earth? Answer with just the ocean name.", "reference": "Pacific Ocean", "tags": ["qa", "geography"], "grading": [{"type": "contains", "answers": ["Pacific"]}]}
+{"id": "qa-006", "prompt": "In what year did World War II end? Answer with just the year.", "reference": "1945", "tags": ["qa", "history"], "grading": [{"type": "contains", "answers": ["1945"]}]}
+{"id": "qa-007", "prompt": "What gas do plants absorb from the atmosphere for photosynthesis? Answer with just the gas name.", "reference": "Carbon dioxide", "tags": ["qa", "science"], "grading": [{"type": "contains", "answers": ["carbon dioxide", "CO2"]}]}
+{"id": "qa-008", "prompt": "What is the capital of Japan? Answer with just the city name.", "reference": "Tokyo", "tags": ["qa", "geography"], "grading": [{"type": "contains", "answers": ["Tokyo"]}]}
+{"id": "qa-009", "prompt": "How many continents are there? Answer with just the number.", "reference": "7", "tags": ["qa", "geography"], "grading": [{"type": "contains", "answers": ["7", "seven"]}]}
+{"id": "qa-010", "prompt": "What is the hardest natural substance? Answer with just one word.", "reference": "Diamond", "tags": ["qa", "science"], "grading": [{"type": "contains", "answers": ["diamond"]}]}
+{"id": "qa-011", "prompt": "Which language is primarily spoken in Brazil? Answer with just the language name.", "reference": "Portuguese", "tags": ["qa", "geography"], "grading": [{"type": "contains", "answers": ["Portuguese"]}]}
+{"id": "qa-012", "prompt": "What is the freezing point of water in degrees Celsius? Answer with just the number.", "reference": "0", "tags": ["qa", "science"], "grading": [{"type": "contains", "answers": ["0", "zero"]}]}
