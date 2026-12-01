@@ -29,3 +29,22 @@ Grader types: `exact_match`, `contains`, `regex`, `numeric`, `json_fields`, `con
 ## Response format (`evalkit.response.v1`)
 
 `item_id`, `response`, `model` are required; `run_id`, `sample`, `prompt`, `latency_s`, `error`, `params` are optional. Anything that can emit that JSONL can be graded.
+
+## Example results
+
+Two local models on the four bundled datasets (temperature 0; open-ended items judged by `ollama:llama3.1:8b`):
+
+| Model | Pass rate (95% CI) | Mean score |
+|---|---|---|
+| `ollama:llama3.2:3b` | 89% (75%-96%) | 0.934 |
+| `ollama:qwen2.5:7b-instruct` | 89% (75%-96%) | 0.903 |
+
+The two models are not separable on this suite (see the paired comparison in the full report). On the 5 judge-graded open-ended items the ranking flipped when the judge prompt was fixed, so those items say more about the judge than about the models.
+
+### How far to trust the judge
+
+On checkable tasks (programmatic gold labels, plus swapped wrong answers as negatives) the judge agreed with gold on 94% of 128 pairs (88%-97% CI), Cohen's kappa 0.88 (almost perfect), false-accept rate 2%, false-reject rate 11%.
+
+Before fixing the judge prompt (my own delimiters were being read as part of the response): accuracy 88%, kappa 0.77, false-reject rate 22%. The fix was designed after inspecting the first run's disagreements on the same pairs, and about half of the pairs are swapped (easy) negatives, so the improvement is indicative rather than proven.
+
+Anything that can be checked by code is graded by code; the judge is used only for open-ended answers.
