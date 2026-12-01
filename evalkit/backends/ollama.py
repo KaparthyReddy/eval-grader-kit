@@ -29,11 +29,15 @@ class OllamaBackend(Backend):
         if params.max_tokens is not None:
             options["num_predict"] = params.max_tokens
 
+        payload = {"model": self.model, "messages": messages, "stream": False, "options": options}
+        if params.json_mode:
+            payload["format"] = "json"
+
         start = time.perf_counter()
         try:
             resp = requests.post(
                 f"{self.host}/api/chat",
-                json={"model": self.model, "messages": messages, "stream": False, "options": options},
+                json=payload,
                 timeout=params.timeout,
             )
         except requests.exceptions.ConnectionError as e:

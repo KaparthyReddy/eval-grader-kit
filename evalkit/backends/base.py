@@ -15,6 +15,7 @@ class GenerationParams:
     seed: int | None = 0
     system: str | None = None
     timeout: float = 120.0
+    json_mode: bool = False
 
     def to_dict(self) -> dict:
         return asdict(self)
